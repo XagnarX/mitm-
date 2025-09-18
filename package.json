@@ -1,0 +1,36 @@
+{
+  "name": "mitm++",
+  "version": "1.0.0",
+  "description": "Traffic interception and analysis tool based on mitmproxy",
+  "scripts": {
+    "start": "./pm2.sh start",
+    "stop": "./pm2.sh stop",
+    "restart": "./pm2.sh restart",
+    "reload": "./pm2.sh reload",
+    "status": "./pm2.sh status",
+    "logs": "./pm2.sh logs",
+    "logs:api": "./pm2.sh logs api",
+    "logs:proxy": "./pm2.sh logs proxy",
+    "logs:frontend": "./pm2.sh logs frontend",
+    "monitor": "./pm2.sh monitor",
+    "dev": "./pm2.sh dev",
+    "prod": "./pm2.sh prod",
+    "delete": "./pm2.sh delete",
+    "setup": "cd frontend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "start:frontend": "pm2 start ecosystem.config.js --only mitm-frontend",
+    "stop:frontend": "pm2 stop mitm-frontend",
+    "restart:frontend": "pm2 restart mitm-frontend"
+  },
+  "keywords": [
+    "mitmproxy",
+    "traffic-analysis",
+    "proxy",
+    "http-interception"
+  ],
+  "author": "agnarsong",
+  "license": "MIT",
+  "devDependencies": {
+    "pm2": "^5.3.0"
+  }
+}
